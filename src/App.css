@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.rotateText {
+  perspective: 1200px;
+}
+
+.rotateText h1 {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  will-change: transform;
+}

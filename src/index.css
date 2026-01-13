@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: 'anzo';
+    src: url(./assests/file.woff2);
+}
+
+
+body {
+  background-color: white; 
+  overflow-x: hidden;
+}
+#page1-in{
+    position: relative;
+    perspective: 700px;
+}
+
+#section2{
+    position: relative;
+    perspective: 700px;
+}
+
+#tiltDiv {
+  width: fit-content;
+}
+
+.rotateText {
+  perspective: 1200px;
+}
+
+.rotateText h1 {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  will-change: transform;
+}
+
+
+
+
