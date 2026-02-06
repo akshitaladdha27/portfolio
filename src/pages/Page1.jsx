@@ -33,12 +33,17 @@ const Page1 = () => {
         mouseMoving(e);
       }}
       // 👇 Padding adjusted for mobile and desktop screens
-      className="h-screen w-full relative p-4 md:p-7 bg-backgroundImg bg-cover bg-center bg-no-repeat"
+      className="h-screen w-full relative p- md:p-7 bg-backgroundImg bg-cover bg-center bg-no-repeat"
     >
-      {/* 👇 Logo size adjusted for mobile and desktop screens */}
-      <img src="/AL_logo.png" alt="logo" className="h-10 w-10 md:h-12 md:w-12" />
+      <div className="top-1 left-0 w-full h-16 flex items-center px-6 z-50">
+        <img
+          src="/AL_logo.png"
+          alt="logo"
+          className="h-10 w-10 md:h-12 md:w-12"
+        />
+      </div>
       
-      <div id="page1-in" className="flex justify-center items-center h-full">
+      <div id="page1-in" className="flex justify-center items-center p-4 h-full">
         <TiltText abc={tiltRef} />
       </div>
       

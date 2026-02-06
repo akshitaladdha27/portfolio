@@ -35,7 +35,7 @@ const TiltText = (props) => {
                 text-[12vw] 
                 max-[1024px]:text-[10vw] 
                 max-[768px]:text-[8vw] 
-                max-[500px]:text-[7vw] 
+                max-[500px]:text-[16vw] 
                 uppercase font-[anzo] text-center
             ">
                 To Hire

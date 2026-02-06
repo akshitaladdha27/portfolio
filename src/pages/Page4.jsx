@@ -16,22 +16,24 @@ const Page3 = () => {
       image: "/weather-app.png",
     },
     {
-      title: "URL-Shortener",
-      description: "A URL Shortener built with Node.js, Express, MongoDB, and EJS.",
-      link: "https://github.com/akshitaladdha27/URL-Shortener.git",
-      image: "/urlshortener.png",
+      title: "PDF Report Generation System",
+      description: "This allows the creation of dynamic PDF reports.",
+      link: "https://github.com/akshitaladdha27/pdf-management-system.git",
+      image: "/pdf-managmenent-system.png",
     },
     {
       title: "TodoContextLocal",
-      description: "A weather application built using React and the OpenWeatherMap API.",
+      description: "In which data store in localStorage and build using react",
       link: "https://akshitaladdha27.github.io/Todocontextlocal/",
       image: "/todoapp.png",
     },
   ];
 
   return (
-    <div className="h-screen p-5 bg-white">
+    <div className="min-h-screen p-5 bg-white">
       <div className="h-full w-full overflow-hidden bg-black rounded-[50px] relative">
+
+        {/* Background video */}
         <video
           autoPlay
           loop
@@ -39,13 +41,32 @@ const Page3 = () => {
           playsInline
           className="absolute top-0 left-0 w-full h-full object-cover"
           src="/project-bg.mp4"
-        ></video>
-        <h1 className="font-[anzo] text-[12vw] text-white absolute uppercase top-0 left-1/2 -translate-x-1/2 z-10 text-center">
+        />
+
+        {/* Title */}
+        <h1
+          className="
+            font-[anzo] uppercase text-white text-center z-10
+            absolute top-6 left-1/2 -translate-x-1/2
+            text-[12vw]
+            max-[768px]:text-[14vw]
+            max-[480px]:text-[16vw]
+          "
+        >
           Projects
         </h1>
 
         {/* Projects Grid */}
-        <div className="relative z-20 mt-[30vh] px-10">
+        <div
+          className="
+            relative z-20
+            mt-[30vh]
+            max-[768px]:mt-[22vh]
+            max-[480px]:mt-[20vh]
+            px-10
+            max-[640px]:px-4
+          "
+        >
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {projects.map((proj, index) => (
               <div
@@ -55,18 +76,22 @@ const Page3 = () => {
                 <img
                   src={proj.image}
                   alt={proj.title}
-                  className="w-full h-60 object-cover"
+                  className="w-full h-60 max-[640px]:h-44 object-cover"
                 />
-                <div className="p-3 flex flex-col justify-between h-[150px]">
+
+                <div className="p-3 flex flex-col justify-between h-[150px] max-[640px]:h-auto">
                   <div className="text-center">
-                    <h3 className="text-1xl font-bold mb-2">{proj.title}</h3>
-                    <p className="text-gray-600 text-lg mb-2">
+                    <h3 className="text-xl max-[640px]:text-lg font-bold mb-2">
+                      {proj.title}
+                    </h3>
+                    <p className="text-gray-600 text-lg max-[640px]:text-sm mb-2">
                       {proj.description}
                     </p>
                   </div>
+
                   <a
                     href={proj.link}
-                    className="bg-blue-300 text-blue-900 text-lg font-bold px-1 py- rounded-lg hover:bg-blue-400 transition w-max mx-auto"
+                    className="bg-blue-300 text-blue-900 text-base md:text-lg font-bold px-3 py-1 rounded-lg hover:bg-blue-400 transition w-max mx-auto"
                   >
                     Check it out
                   </a>
@@ -75,17 +100,24 @@ const Page3 = () => {
             ))}
           </div>
 
-          <div className="text-center mt-12">
+          {/* See more */}
+          <div className="text-center mt-12 mb-5 ">
             <a
               href="https://github.com/akshitaladdha27?tab=repositories"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-white text-gray-600 font-bold text-xl px-8 py-3 rounded-full hover:bg-gray-300 transition-colors duration-300"
+              className="
+                inline-block bg-white text-gray-600 font-bold
+                text-xl max-[640px]:text-base
+                px-8 py-3 rounded-full
+                hover:bg-gray-300 transition-colors
+              "
             >
               See More Projects
             </a>
           </div>
         </div>
+
       </div>
     </div>
   );
