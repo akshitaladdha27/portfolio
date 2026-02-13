@@ -17,21 +17,11 @@ const Page1Bottom = () => {
             text-sm sm:text-base md:text-2xl
             font-bold
             text-blue-100
-            tracking-wide
+            tracking-wide 
           "
         >
-          BRAND DEVELOPER | WEBSITE DESIGN
+          Frontend Developer
         </h2>
-
-        <h3
-          className="
-            text-xs sm:text-sm md:text-xl
-            text-blue-100
-            mt-1
-          "
-        >
-          HANDLE BACKEND
-        </h3>
       </div>
     </div>
   );

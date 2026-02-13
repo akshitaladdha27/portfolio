@@ -1,7 +1,6 @@
 import React from "react";
+import "./index.css";
 import Page1 from "./pages/Page1.jsx";
-import Page2A from "./pages/Page2A.jsx";
-import Page2B from "./pages/Page2B.jsx";
 import Page3 from "./pages/Page3.jsx";
 import Page4 from "./pages/Page4.jsx";
 import Page5 from "./pages/Page5.jsx";
@@ -32,25 +31,25 @@ export default function App() {
           <Page1 />
         </div>
 
-        <div id="Page2">
+        {/* <div id="Page2">
           <Page2A />
           <Page2B />
-        </div>
-
-        <div id="Page3">
-          <Page3 />
-        </div>
+        </div> */}
 
         <div id="Page4">
           <Page4 />
         </div>
 
-        <div id="Page5">
-          <Page5 />
+         <div id="Page6" className="mb-0">
+          <Page6 />
         </div>
 
-        <div id="Page6">
-          <Page6 />
+        <div id="Page3" >
+          <Page3 />
+        </div>
+
+        <div id="Page5">
+          <Page5 />
         </div>
 
         <div id="HireMe">

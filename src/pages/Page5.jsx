@@ -1,23 +1,23 @@
 import React, { useState, useEffect } from "react";
 
 const skills = [
-  { name: "HTML", category: "Frontend", color: "from-orange-300 to-red-300", level: 90 },
-  { name: "Tailwind CSS", category: "Frontend", color: "from-cyan-300 to-blue-300", level: 70 },
-  { name: "JavaScript", category: "Frontend", color: "from-yellow-300 to-orange-300", level: 70 },
-  { name: "TypeScript", category: "Frontend", color: "from-blue-300 to-blue-400", level: 20 },
-  { name: "React", category: "Frontend", color: "from-blue-300 to-cyan-300", level: 60 },
-  { name: "REST API", category: "Backend", color: "from-green-300 to-emerald-300", level: 50 },
-  { name: "MERN", category: "Backend", color: "from-purple-300 to-pink-300", level: 70 },
-  { name: "Java", category: "DSA", color: "from-red-300 to-orange-300", level: 40 },
-  { name: "MongoDB", category: "Database", color: "from-green-300 to-teal-300", level: 70 },
-  { name: "DSA", category: "LeetCode", color: "from-indigo-300 to-purple-300", level: 20 },
+  { name: "Framer", category: "Frontend", icon: "/Framer.webp", color: "from-blue-300 to-blue-300", },
+  { name: "GSAP", category: "Frontend", icon:"/gsap.jpeg", color: "from-blue-300 to-blue-300", level: 70 },
+  { name: "Git", category: "Frontend", icon:"/git.png", color: "from-blue-300 to-blue-300", level: 70 },
+  { name: "NPM", category: "Frontend", icon:"/npm.jpeg", color: "from-blue-300 to-blue-300", level: 20 },
+  { name: "Typescript", category: "Frontend", icon:"/typscript.png", color: "from-blue-300 to-blue-300", level: 60 },
+  // { name: "REST API", category: "Backend", color: "from-blue-300 to-blue-300", level: 50 },
+  // { name: "MERN", category: "Backend", color: "from-blue-300 to-blue-300", level: 70 },
+  // { name: "Java", category: "DSA", color: "from-blue-300 to-blue-300", level: 40 },
+  // { name: "MongoDB", category: "Database", color: "from-blue-300 to-blue-300", level: 70 },
+  // { name: "DSA", category: "LeetCode", color: "from-blue-300 to-blue-300", level: 20 },
 ];
 
 const Page5 = () => {
   const [visibleSkills, setVisibleSkills] = useState([]);
   const [selectedCategory, setSelectedCategory] = useState("All");
 
-  const categories = ["All", "Frontend", "Backend", "DSA", "LeetCode"];
+  // const categories = ["All", "Frontend", "Backend", "DSA", "LeetCode"];
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -31,8 +31,8 @@ const Page5 = () => {
     : skills.filter(skill => skill.category === selectedCategory);
 
   return (
-    <div className="min-h-screen p-5 md:p-6">
-      <div className="relative w-full  mx-auto min-h-screen overflow-hidden rounded-[50px] backdrop-blur-md border border-white/10">
+    <div className="min-h-screen p-5 md:px-5 py-6  overflow-hidden">
+      <div className="relative w-full  mx-auto  overflow-hidden rounded-[50px] backdrop-blur-md border border-white/10">
         <div className="absolute inset-0 bg-black">
           {/* Starfield */}
           <div className="absolute inset-0">
@@ -53,7 +53,7 @@ const Page5 = () => {
           </div>
 
           {/* Border Frame */}
-          <div className="absolute inset-4 border-2 border-white/30"></div>
+          <div className="absolute inset-4 border-2 rounded-[50px] border-white/30"></div>
 
           {/* Geometric Shapes */}
           <div className="absolute inset-0 overflow-hidden">
@@ -159,9 +159,10 @@ const Page5 = () => {
         </div>
 
         {/* Content Container */}
-        <div className="relative z-10 flex flex-col h-full min-h-screen">
+        <div className="relative z-10 flex flex-col px-5 md:px-0 py-12">
           {/* Header Section */}
-          <div className="flex-shrink-0 pt-8 pb-6">
+          <div className="pt-0 md:pt-6 md:pb-6 pb-0">
+
             {/* Category Filter */}
             {/* <div className="flex justify-center mb-6 px-4">
               <div className="flex flex-wrap justify-center gap-2 md:gap-3">
@@ -182,16 +183,22 @@ const Page5 = () => {
             </div> */}
 
             {/* Title */}
-            <div className="text-center px-4">
-              <h1 className="font-[anzo] text-4xl md:text-6xl lg:text-8xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 uppercase leading-tight">
-                Skills
+            <div className="text-center">
+              <h1 className="font-[anzo] 
+                            text-6xl sm:text-7xl md:text-9xl lg:text-[150px] 
+                            font-bold 
+                            text-transparent bg-clip-text 
+                            bg-gradient-to-r from-blue-300 via-blue-300 to-blue-300 
+                            uppercase 
+                            leading-none">
+                TOOLS
               </h1>
-              <div className="w-20 md:w-24 h-1 bg-gradient-to-r from-blue-400 to-purple-400 mx-auto rounded-full"></div>
+
             </div>
           </div>
 
-          <div className="flex justify-center mb-6 px-4">
-              <div className="flex flex-wrap justify-center gap-2 md:gap-3">
+          {/* <div className="flex justify-center mb-0 px-4"> */}
+              {/* <div className="flex flex-wrap justify-center gap-2 md:gap-3">
                 {categories.map((category) => (
                   <button
                     key={category}
@@ -205,39 +212,66 @@ const Page5 = () => {
                     {category}
                   </button>
                 ))}
-              </div>
-            </div>
+              </div> */}
+          {/* </div> */}
 
           {/* Skills Grid Section */}
-          <div className="flex-1 flex items-center justify-center pb-8 px-4">
+          <div className="flex justify-center pt-8 pd-60 md:pb-80 px-4">
+
             <div className="w-full max-w-6xl">
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6">
-                {filteredSkills.map((skill, index) => (
-                  <div
-                    key={skill.name}
-                    className={`group relative overflow-hidden rounded-xl bg-gradient-to-br ${skill.color} p-0.5 transform transition-all duration-700 hover:scale-105 hover:-rotate-1 ${
-                      visibleSkills.includes(skills.indexOf(skill)) 
-                        ? "translate-y-0 opacity-100" 
-                        : "translate-y-8 opacity-0"
-                    }`}
+              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 md:gap-10">
+
+                  {filteredSkills.map((skill, index) => (
+                    <div
+                      key={skill.name}
+                      className={`group transition-all duration-700 ${
+                    visibleSkills.includes(skills.indexOf(skill)) 
+                      ? "translate-y-0 opacity-100" 
+                      : "translate-y-8 opacity-0"
+                  }`}
+
                     style={{ 
                       transitionDelay: `${index * 150}ms`,
                     }}
                   >
                     {/* Skill Card */}
-                    <div className="relative bg-gray-900/95 backdrop-blur-sm rounded-xl p-4 md:p-5 h-32 md:h-36">
-                      {/* Skill Name */}
-                      <h3 className="text-lg md:text-xl font-bold text-white mb-2 line-clamp-1 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-gray-300 transition-all duration-300">
+                    <div className="relative 
+                                  bg-white/5 
+                                    backdrop-blur-xl 
+                                    border border-white/20 
+                                    rounded-2xl 
+                                    p-6 
+                                    h-40 
+                                    flex flex-col 
+                                    items-center 
+                                    justify-center
+                                    transition-all duration-500
+                                    group-hover:scale-110
+                                    group-hover:border-blue-300
+                                    group-hover:shadow-[0_0_30px_rgba(147,197,253,0.5)]">
+
+                      {/* Icon */}
+                      <div className="mb-4 flex items-center justify-center">
+                        <img
+                          src={skill.icon}
+                          alt={skill.name}
+                          className="w-14 h-14 object-contain transition-all duration-500 group-hover:scale-125"
+                        />
+                      </div>
+
+                      {/* Name */}
+                      <h3 className="text-lg font-semibold text-white tracking-wide">
                         {skill.name}
                       </h3>
+
                       
                       {/* Category Badge */}
-                      <span className="inline-block px-2 py-1 text-xs font-medium text-white/80 bg-white/10 rounded-md mb-3 backdrop-blur-sm">
+                      {/* <span className="inline-block px-2 py-1 text-xs font-medium text-white/80 bg-white/10 rounded-md mb-3 backdrop-blur-sm">
                         {skill.category}
-                      </span>
+                      </span> */}
                       
                       {/* Skill Level Bar */}
-                      <div className="relative">
+                      {/* <div className="relative">
                         <div className="flex justify-between items-center mb-2">
                           <span className="text-xs text-white/70">Level</span>
                           <span className="text-xs font-semibold text-white">{skill.level}%</span>
@@ -251,7 +285,7 @@ const Page5 = () => {
                             }}
                           />
                         </div>
-                      </div>
+                      </div> */}
 
                       {/* Hover Effect Overlay */}
                       <div className="absolute inset-0 bg-gradient-to-br from-white/0 to-white/5 opacity-0 group-hover:opacity-100 transition-all duration-300 rounded-xl pointer-events-none" />

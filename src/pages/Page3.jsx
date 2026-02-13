@@ -2,8 +2,8 @@ import React from "react";
 
 const Page3 = () => {
   return (
-    <div className="min-h-screen p-4 md:p-5 bg-white">
-      <div className="h-full min-h-[90vh] w-full overflow-hidden bg-black rounded-[30px] md:rounded-[50px] relative flex flex-col lg:flex-row items-center justify-center p-8 md:p-16">
+    <div className=" pt-10 md:pt-0 px-5 pb-4 bg-white  overflow-hidden">
+      <div className="h-full min-h-[95vh] w-full overflow-hidden bg-black rounded-[50px] md:rounded-[50px] relative flex flex-col lg:flex-row items-center justify-center p-8 md:p-16">
         
         {/* Background Video */}
         <video
@@ -12,14 +12,14 @@ const Page3 = () => {
           muted
           playsInline
           className="absolute top-0 left-0 w-full h-full object-cover opacity-60"
-          src="/about-bg.mp4"
+          src="/file.mp4"
         />
 
         {/* Content Wrapper */}
         <div className="relative z-10 w-full max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
           
           {/* Left side - Image */}
-          <div className="w-full lg:w-1/2 flex justify-center lg:justify-end">
+          <div className="w-full lg:w-1/2 flex pt-4 justify-center lg:justify-end">
             <div className="w-[280px] h-[280px] sm:w-[350px] sm:h-[350px] lg:w-[450px] lg:h-[450px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white/10">
               <img
                 src="/profile1.jpeg"
@@ -33,30 +33,21 @@ const Page3 = () => {
           <div className="w-full lg:w-1/2 text-center lg:text-left">
             {/* Name section */}
             <div className="mb-6 md:mb-8">
-              <h2 className="text-4xl sm:text-5xl lg:text-7xl font-bold text-white mb-4 lg:mb-6 leading-tight">
+              <h2 className="text-4xl sm:text-5xl lg:text-9xl font-bold font-[anzo] text-blue-300 mb-4 lg:mb-6 leading-tight">
                 I'm Akshita Laddha
               </h2>
               <div className="flex flex-wrap justify-center lg:justify-start gap-3 md:gap-4 mb-6 md:mb-8">
-                <span className="px-4 py-2 md:px-6 md:py-3 text-sm md:text-lg bg-white/15 backdrop-blur-md rounded-full text-white font-medium border border-white/25 hover:bg-white/25 transition-all">
+                <span className="px-4 py-2 md:px-6 md:py-3 text-sm md:text-lg bg-white/15 backdrop-blur-md rounded-full text-white/90 font-medium  border border-white/25 hover:bg-white/25 transition-all">
                   Full-Stack Developer
-                </span>
-                <span className="px-4 py-2 md:px-6 md:py-3 text-sm md:text-lg bg-white/15 backdrop-blur-md rounded-full text-white font-medium border border-white/25 hover:bg-white/25 transition-all">
-                  Student
                 </span>
               </div>
             </div>
 
             {/* Description */}
             <div className="max-w-2xl mx-auto lg:mx-0">
-              <p className="text-base md:text-lg lg:text-xl text-white font-light leading-relaxed opacity-90">
-                I’m a final-year Computer Science engineering student with a 
-                strong interest in full-stack development. Over the past few
-                years, I’ve built projects using React, Node.js, and MongoDB, and
-                I’m eager to apply my skills to real-world applications while
-                continuing to grow as a developer. I’m also currently learning
-                Data Structures and Algorithms in Java, solving around 3 problems
-                a day on LeetCode to strengthen my problem-solving skills. I enjoy
-                turning ideas into functional applications and aspire to
+              <p className="text-base md:text-lg lg:text-xl text-justify text-white/90 font-light leading-relaxed opacity-90">
+                I'm Software developer and I believes in solving problems with code. I focus on Next.js, Node.js, and Typescript, and I love building scalable web applications. So far I have worked on projects like PDF Management System and Expense Tracker, where I learned to handle complex logic and smooth UI. <br></br>
+                Currently, I’m building something really exciting: An Streaming application and AI powered application. My goal is to bridge the gap between seamless content delivery and intelligent user experiences. I enjoy turning ideas into functional applications and aspire to
                 contribute as a software developer, creating solutions that make a
                 real impact.
               </p>

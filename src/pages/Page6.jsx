@@ -3,19 +3,20 @@ import React from "react";
 const experiences = [
   {
     id: 1,
-    company: "ProEducator (Remote)",
-    role: "Full-Stack Developer Internship",
-    duration: "3 Months June 2025 - Sept 2025",
+    company: "Frontend website development",
+    // role: "Frontend Developer",
+    duration: "2 Weeks",
     period: "",
     status: "completed",
     description:
-      "Completed an internship focused on advanced software development practices, system architecture, and leading development initiatives.",
+      "A Frontend website development service that transforms your vision into a stunning online presence. I specialize in crafting visually captivating and user-friendly websites using cutting-edge technologies. With a focus on responsive design, seamless navigation, and engaging user experiences, I bring your ideas to life with precision and creativity. Whether you need a portfolio, business site, or e-commerce platform, I deliver high-quality results that exceed expectations.",
     technologies: [
       "TypeScript",
       "JavaScript",
+      "Node.js",
+      "React",
       "Next.js",
       "Animation using Framer and GSAP",
-      "Tools like Pandadoc, Hubspot, CourseFinder",
     ],
     achievements: [],
     color: "from-purple-500 to-pink-500",
@@ -27,7 +28,7 @@ const Page6 = () => {
   const currentExperience = experiences[0];
 
   return (
-    <div className="min-h-screen p-5">
+    <div className="md:pb-10 px-4  overflow-hidden">
       <div className="h-full w-full overflow-hidden rounded-[50px] relative border border-white/10">
 
         {/* Background */}
@@ -42,28 +43,19 @@ const Page6 = () => {
           />
 
           {/* Header */}
-          <div className="relative z-10 text-center pt-12 pb-6 max-[640px]:pt-8 max-[640px]:pb-4">
-            <span className="text-white/60 text-sm font-mono tracking-wider">
-              PROFESSIONAL JOURNEY
-            </span>
-
+          <div className="relative z-10 text-center pt-12 max-[640px]:pt-8 max-[640px]:pb-4">
             <h1
               className="
-                text-4xl md:text-6xl
-                max-[640px]:text-3xl
-                font-bold text-transparent bg-clip-text
-                bg-gradient-to-r from-white via-blue-200 to-purple-200
-                mb-3
+                text-4xl md:text-9xl
+                max-[640px]:text-6xl
+                font-bold text-transparent bg-clip-text font-[anzo]
+                bg-gradient-to-r from-white via-blue-300 to-purple-200
               "
             >
-              EXPERIENCE
+              SERVICE
             </h1>
 
-            <div className="w-24 h-1 bg-gradient-to-r from-blue-400 to-purple-400 mx-auto rounded-full" />
-
-            <p className="text-white/70 mt-4 text-base max-[640px]:text-sm max-w-2xl mx-auto">
-              3 months of dedicated Full- Stack Developer experience
-            </p>
+            
           </div>
 
           {/* Content */}
@@ -81,16 +73,17 @@ const Page6 = () => {
                 {/* Company */}
                 <div className="mb-5">
                   <div className="flex items-center justify-between mb-2">
-                    <h3 className="text-2xl max-[640px]:text-lg font-bold text-white">
+                    <h3 className="text-2xl max-[640px]:text-lg font-bold text-white/90">
                       {currentExperience.company}
                     </h3>
 
-                    <span
-                      className="px-3 py-1 rounded-full text-xs font-semibold
-                                 bg-blue-500/20 text-blue-400 border border-blue-500/30"
+                    <a
+                      href="#HireMe"
+                      className="px-3 py-1 rounded-full text-xs font-semibold text-center
+                                 bg-blue-200/20 text-blue-300 border border-blue-500/30"
                     >
-                      COMPLETED
-                    </span>
+                      CONTACT FOR PRICING
+                    </a>
                   </div>
 
                   <p className="text-xl max-[640px]:text-base text-white/90 mb-2">
@@ -99,7 +92,7 @@ const Page6 = () => {
 
                   <div className="flex flex-wrap gap-2 text-white/60 text-sm">
                     <span className="flex items-center">
-                      <div className="w-2 h-2 bg-purple-400 rounded-full mr-2" />
+                      <div className="w-2 h-2 bg-blue-300 rounded-full mr-2" />
                       {currentExperience.duration}
                     </span>
                   </div>
@@ -113,14 +106,14 @@ const Page6 = () => {
                 {/* Tech */}
                 <div className="mb-5">
                   <h4 className="text-white/90 font-semibold mb-3">
-                    Technologies Used
+                    Technologies
                   </h4>
 
                   <div className="flex flex-wrap gap-2">
                     {currentExperience.technologies.map((tech, i) => (
                       <span
                         key={i}
-                        className="px-3 py-1 bg-white/10 text-white/80 rounded-full text-xs md:text-sm border border-white/20"
+                        className="px-3 py-1 bg-white/10 text-blue-300 rounded-full text-xs md:text-sm border border-white/20"
                       >
                         {tech}
                       </span>

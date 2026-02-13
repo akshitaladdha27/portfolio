@@ -30,7 +30,7 @@ const Page3 = () => {
   ];
 
   return (
-    <div className="min-h-screen p-5 bg-white">
+    <div className="min-h-screen px-5 py-10 bg-white  overflow-hidden">
       <div className="h-full w-full overflow-hidden bg-black rounded-[50px] relative">
 
         {/* Background video */}
@@ -46,9 +46,9 @@ const Page3 = () => {
         {/* Title */}
         <h1
           className="
-            font-[anzo] uppercase text-white text-center z-10
-            absolute top-6 left-1/2 -translate-x-1/2
-            text-[12vw]
+            font-[anzo] uppercase text-blue-300 text-center pt- z-10
+            absolute top-0 left-1/2 -translate-x-1/2
+            text-[10vw]
             max-[768px]:text-[14vw]
             max-[480px]:text-[16vw]
           "
@@ -62,7 +62,7 @@ const Page3 = () => {
             relative z-20
             mt-[30vh]
             max-[768px]:mt-[22vh]
-            max-[480px]:mt-[20vh]
+            max-[480px]:mt-[17vh]
             px-10
             max-[640px]:px-4
           "
@@ -91,7 +91,7 @@ const Page3 = () => {
 
                   <a
                     href={proj.link}
-                    className="bg-blue-300 text-blue-900 text-base md:text-lg font-bold px-3 py-1 rounded-lg hover:bg-blue-400 transition w-max mx-auto"
+                    className="bg-blue-300 text-blue-900 text-base md:text-lg font-bold px-3  py-1 md:py-0 rounded-lg hover:bg-blue-200 transition w-max mx-auto"
                   >
                     Check it out
                   </a>
@@ -107,10 +107,10 @@ const Page3 = () => {
               target="_blank"
               rel="noopener noreferrer"
               className="
-                inline-block bg-white text-gray-600 font-bold
+                inline-block bg-blue-300 text-blue-900 font-bold
                 text-xl max-[640px]:text-base
                 px-8 py-3 rounded-full
-                hover:bg-gray-300 transition-colors
+                hover:bg-blue-200 transition-colors
               "
             >
               See More Projects

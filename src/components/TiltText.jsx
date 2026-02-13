@@ -5,7 +5,7 @@ const TiltText = (props) => {
         <div
             id="tiltDiv"
             ref={props.abc}
-            className="text-white absolute top-[0%] transform flex flex-col items-center justify-center -translate-y-10"
+            className="text-white absolute top-[30%] md:top-[5%] transform flex flex-col items-center justify-center -translate-y-10"
         >
             {/* First Heading */}
             <h1 className="
