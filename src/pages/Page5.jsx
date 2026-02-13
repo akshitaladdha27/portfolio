@@ -15,7 +15,7 @@ const skills = [
 
 const Page5 = () => {
   const [visibleSkills, setVisibleSkills] = useState([]);
-  const [selectedCategory, setSelectedCategory] = useState("All");
+  const [selectedCategory] = useState("All");
 
   // const categories = ["All", "Frontend", "Backend", "DSA", "LeetCode"];
 
